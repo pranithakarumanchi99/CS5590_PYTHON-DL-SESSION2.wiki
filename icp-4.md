@@ -4,7 +4,6 @@ NAME : PRANITHA SAROJ KARUMANCHI
 
 CLASS ID: 10
 
-### YOUTUBE VIDEO LINK:
 
 Implementing Naïve Bayes method using scikit-learn library.
 
