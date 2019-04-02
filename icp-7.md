@@ -9,8 +9,7 @@
 ### * In the second program, I used the breast cancer data set and made necessary changes to the code. Below are the respective code snippets and output.
 
 
-![](https://github.com/pranithakarumanchi99/CS5590_PYTHON-DL-
-SESSION2/blob/master/icp%207/source/New%20folder/WhatsApp%20Image%202019-03-29%20at%204.44.16%20PM%20(1).jpeg)
+![](https://github.com/pranithakarumanchi99/CS5590_PYTHON-DL-SESSION2/blob/master/icp%207/source/New%20folder/WhatsApp%20Image%202019-03-29%20at%204.44.16%20PM%20(1).jpeg)
 
 ![](https://github.com/pranithakarumanchi99/CS5590_PYTHON-DL-SESSION2/blob/master/icp%207/source/New%20folder/WhatsApp%20Image%202019-03-29%20at%204.44.16%20PM.jpeg)
 
